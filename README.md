@@ -22,3 +22,7 @@ Use `make lint`, `make test` or `make build` for individual stages. `make clean`
 Pull requests and pushes to `main` run the checks. Tags matching `v*` repeat them and archive the build as a workflow artifact, not a public release.
 
 License: [Apache-2.0](LICENSE).
+
+## Engineering policy
+
+[Organization rules for contributors and agents](AGENTS.md) · [Review process](CONTRIBUTING.md)

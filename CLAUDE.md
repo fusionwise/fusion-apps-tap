@@ -6,6 +6,8 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 Casks identify an application bundle and archive. Services name a required bundle. Reject services whose provider is missing. Fixtures are not release inputs.
 
+@AGENTS.md
+
 ## Verification
 
 - Prerequisites: Python 3.11+ with venv and pip. Run `make setup` first.
